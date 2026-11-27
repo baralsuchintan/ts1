@@ -1,0 +1,66 @@
+[
+  {
+    "username": "gc.sharma",
+    "password": "demo@123",
+    "role": "general_counsel",
+    "matters": ["*"],
+    "display_name": "Ananya Sharma",
+    "team": "Office of the GC"
+  },
+  {
+    "username": "adv.rao",
+    "password": "demo@123",
+    "role": "corporate_counsel",
+    "matters": ["MTR-017"],
+    "display_name": "Advait Rao",
+    "team": "Corporate & Commercial"
+  },
+  {
+    "username": "adv.nair",
+    "password": "demo@123",
+    "role": "corporate_counsel",
+    "matters": ["MTR-031"],
+    "display_name": "Meera Nair",
+    "team": "Corporate & Commercial"
+  },
+  {
+    "username": "adv.khan",
+    "password": "demo@123",
+    "role": "litigation_counsel",
+    "matters": ["MTR-031", "MTR-044"],
+    "display_name": "Imran Khan",
+    "team": "Litigation & Disputes"
+  },
+  {
+    "username": "adv.iyer",
+    "password": "demo@123",
+    "role": "litigation_counsel",
+    "matters": ["MTR-044"],
+    "display_name": "Lakshmi Iyer",
+    "team": "Litigation & Disputes"
+  },
+  {
+    "username": "comp.deshpande",
+    "password": "demo@123",
+    "role": "compliance_officer",
+    "matters": ["MTR-023"],
+    "display_name": "Suresh Deshpande",
+    "team": "Compliance & Governance"
+  },
+  {
+    "username": "comp.bose",
+    "password": "demo@123",
+    "role": "compliance_officer",
+    "matters": [],
+    "display_name": "Ritika Bose",
+    "team": "Compliance & Governance"
+  },
+  {
+    "username": "para.sneha",
+    "password": "demo@123",
+    "role": "paralegal",
+    "matters": ["MTR-017"],
+    "display_name": "Sneha Kulkarni",
+    "team": "Support"
+  }
+]

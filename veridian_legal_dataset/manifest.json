@@ -1,0 +1,137 @@
+{
+  "documents": [
+    {
+      "filename": "legal_hub_handbook.md",
+      "path": "documents/general/legal_hub_handbook.md",
+      "collection": "general",
+      "access_roles": ["corporate_counsel", "litigation_counsel", "compliance_officer", "paralegal", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "code_of_business_conduct.md",
+      "path": "documents/general/code_of_business_conduct.md",
+      "collection": "general",
+      "access_roles": ["corporate_counsel", "litigation_counsel", "compliance_officer", "paralegal", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "records_retention_policy.md",
+      "path": "documents/general/records_retention_policy.md",
+      "collection": "general",
+      "access_roles": ["corporate_counsel", "litigation_counsel", "compliance_officer", "paralegal", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "legal_hub_faqs.md",
+      "path": "documents/general/legal_hub_faqs.md",
+      "collection": "general",
+      "access_roles": ["corporate_counsel", "litigation_counsel", "compliance_officer", "paralegal", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "contract_review_playbook.md",
+      "path": "documents/contracts/contract_review_playbook.md",
+      "collection": "contracts",
+      "access_roles": ["corporate_counsel", "paralegal", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "vendor_msa_template.md",
+      "path": "documents/contracts/vendor_msa_template.md",
+      "collection": "contracts",
+      "access_roles": ["corporate_counsel", "paralegal", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "nda_clause_library.md",
+      "path": "documents/contracts/nda_clause_library.md",
+      "collection": "contracts",
+      "access_roles": ["corporate_counsel", "paralegal", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "project_falcon_due_diligence_memo.md",
+      "path": "documents/contracts/project_falcon_due_diligence_memo.md",
+      "collection": "contracts",
+      "access_roles": ["corporate_counsel", "general_counsel"],
+      "matter_id": "MTR-017"
+    },
+    {
+      "filename": "litigation_hold_procedure.md",
+      "path": "documents/litigation/litigation_hold_procedure.md",
+      "collection": "litigation",
+      "access_roles": ["litigation_counsel", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "court_filing_and_limitation_guide.md",
+      "path": "documents/litigation/court_filing_and_limitation_guide.md",
+      "collection": "litigation",
+      "access_roles": ["litigation_counsel", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "settlement_authority_matrix.md",
+      "path": "documents/litigation/settlement_authority_matrix.md",
+      "collection": "litigation",
+      "access_roles": ["litigation_counsel", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "meridian_arbitration_memo.md",
+      "path": "documents/litigation/meridian_arbitration_memo.md",
+      "collection": "litigation",
+      "access_roles": ["litigation_counsel", "general_counsel"],
+      "matter_id": "MTR-031"
+    },
+    {
+      "filename": "anti_bribery_policy.md",
+      "path": "documents/compliance/anti_bribery_policy.md",
+      "collection": "compliance",
+      "access_roles": ["compliance_officer", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "dpdp_data_protection_guide.md",
+      "path": "documents/compliance/dpdp_data_protection_guide.md",
+      "collection": "compliance",
+      "access_roles": ["compliance_officer", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "insider_trading_code.md",
+      "path": "documents/compliance/insider_trading_code.md",
+      "collection": "compliance",
+      "access_roles": ["compliance_officer", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "project_harbor_investigation_report.md",
+      "path": "documents/compliance/project_harbor_investigation_report.md",
+      "collection": "compliance",
+      "access_roles": ["compliance_officer", "general_counsel"],
+      "matter_id": "MTR-023"
+    },
+    {
+      "filename": "trademark_guide.md",
+      "path": "documents/ip/trademark_guide.md",
+      "collection": "ip",
+      "access_roles": ["corporate_counsel", "litigation_counsel", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "patent_and_invention_process.md",
+      "path": "documents/ip/patent_and_invention_process.md",
+      "collection": "ip",
+      "access_roles": ["corporate_counsel", "litigation_counsel", "general_counsel"],
+      "matter_id": "NONE"
+    },
+    {
+      "filename": "novagen_patent_strategy_note.md",
+      "path": "documents/ip/novagen_patent_strategy_note.md",
+      "collection": "ip",
+      "access_roles": ["litigation_counsel", "general_counsel"],
+      "matter_id": "MTR-044"
+    }
+  ]
+}
